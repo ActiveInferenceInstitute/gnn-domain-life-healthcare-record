@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gnn-domain-life-healthcare-record"
+description = "Reversible FHIR field index and standalone GNN research models"
+version = "2026.12.17.post11"
+requires-python = ">=3.14"
+dependencies = []
+license = "Apache-2.0"
+readme = "README.md"
+
+[project.scripts]
+gnn-healthcare-record = "healthcare_record.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["healthcare_record*"]
+
+[tool.setuptools.package-data]
+healthcare_record = ["data/*.json.gz", "*.jl", "native/*", "probabilistic_fields/*.jl", "joint_factors/*.jl", "conformance/*.java"]
+
+[tool.setuptools.data-files]
+"share/gnn-domain-life-healthcare-record/models" = ["models/*.gnn.md", "models/*.jl", "models/*.gz", "models/*.json"]

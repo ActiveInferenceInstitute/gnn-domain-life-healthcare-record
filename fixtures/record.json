@@ -1,0 +1,29 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {"fullUrl":"urn:uuid:f09ce303-cee9-4b2a-be0d-e47c49390f41","resource":{
+      "resourceType":"Patient","id":"synthetic-1",
+      "identifier":[{"system":"https://example.invalid/gnn","value":"fiction-only"}],
+      "name":[{"family":"Example","given":["Fictional", "GNN"]}],
+      "birthDate":"2019",
+      "_birthDate":{"extension":[{"url":"https://example.invalid/gnn/data-source","valueString":"synthetic"}]},
+      "text":{"status":"generated","div":"<div xmlns=\"http://www.w3.org/1999/xhtml\">Synthetic individual</div>"}
+    }},
+    {"fullUrl":"urn:uuid:c22722bf-552f-44d2-80e4-92d5f942f211","resource":{
+      "resourceType":"Observation","id":"synthetic-finding","status":"final",
+      "code":{"coding":[{"system":"https://example.invalid/gnn/synthetic-signs","code":"craniosynostosis-observed"}]},
+      "subject":{"reference":"urn:uuid:f09ce303-cee9-4b2a-be0d-e47c49390f41"},
+      "effectiveDateTime":"2026-03-01T10:00:00Z","valueBoolean":true
+    }},
+    {"fullUrl":"urn:uuid:36b5af07-70cf-442b-b2b9-c5c6e73879a4","resource":{
+      "resourceType":"Observation","id":"synthetic-measurement","status":"final",
+      "code":{"text":"Synthetic measurement"},
+      "subject":{"reference":"Patient/synthetic-1"},
+      "valueQuantity":{"value":12.3400,"unit":"mm","system":"http://unitsofmeasure.org","code":"mm"}
+    }},
+    {"fullUrl":"urn:uuid:30800456-8ab6-4d50-a544-6b286afbc933","resource":{
+      "resourceType":"Binary","id":"synthetic-binary","contentType":"text/plain","data":"ZmFrZQ=="
+    }}
+  ]
+}

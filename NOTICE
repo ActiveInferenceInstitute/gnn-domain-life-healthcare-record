@@ -1,0 +1,7 @@
+GNN Domain Life Healthcare Record
+
+The bundled field catalogs are derived from the HL7 FHIR R4 and R5 specification artifacts.
+FHIR is © and ® HL7. The right to maintain FHIR remains vested in HL7.
+https://hl7.org/fhir/R4/license.html
+https://hl7.org/fhir/R5/license.html
+The synthetic fixtures use project-defined test codes.

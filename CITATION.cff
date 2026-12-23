@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Cite the GNN Life DOI for the release; cite this repository for the domain package.
+title: gnn-domain-life-healthcare-record — GNN Life domain package
+type: software
+authors:
+- family-names: Friedman
+  given-names: Daniel Ari
+  affiliation: Active Inference Institute
+  orcid: https://orcid.org/0000-0001-6232-9096
+license: Apache-2.0
+version: 2026.12.17.post11
+abstract: >-
+  Healthcare-record field catalogs, reversible FHIR indexing, reference audit, longitudinal inference, openEHR RM JSON index and OMOP PERSON projection. This package is part of the GNN Life Post29 release
+  (2026.12.17.post29). No raw participant-level records are included.
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-life-healthcare-record
+date-released: '2026-12-23'
+preferred-citation:
+  type: unpublished
+  title: 'GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes'
+  authors:
+  - family-names: Friedman
+    given-names: Daniel Ari
+    affiliation: Active Inference Institute
+    orcid: https://orcid.org/0000-0001-6232-9096
+  doi: 10.5281/zenodo.25578807
+  year: 2026
+  version: 2026.12.17.post29
+  url: https://doi.org/10.5281/zenodo.25578807
