@@ -195,7 +195,8 @@ deterministic witness declares its expected constraint outcome in source.
 
 The standalone modules expose HL7 whole-resource validation, release-matched
 profile snapshots, temporal record graphs and the shared JointFactors renderer.
-The release includes the [validator setup and evidence](../profiles/README.md).
+The release includes the validator setup and evidence; that material is not
+committed to this repository.
 Use a trusted local validation receipt for every input, including NDJSON rows
 in source order. Repeat explicit profiles on both commands.
 
@@ -206,7 +207,7 @@ python3 -m healthcare_record.joint_factors execute patient-graphs/patient-0.gnn.
 ```
 
 The `--synthetic` option explicitly labels fictional inputs. The example
-[mapping](../cooperation/fixtures/joint-mapping.json) defines fictional
+joint mapping is not committed to this repository; it defines fictional
 state dynamics and measurement error. Its weights are unsuitable for patient
 prediction. The clinical compiler expects an ordered, offset-aware series
 of windows and one patient identity per subject partition. `--asof` restricts
