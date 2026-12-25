@@ -52,6 +52,20 @@ class FieldCompilerTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid field binding"):
             render(instance, inventory, manifest)
 
+    def test_bound_fixture_digest_and_catalog_coverage(self):
+        fixture_digest = digest(dump(read_record(FIXTURE)))
+        for release, definitions, fields in (("R4", 649, 12927), ("R5", 295, 15312)):
+            with self.subTest(release=release):
+                coverage_record = load((MODELS / f"coverage-{release}.json").read_bytes())
+                self.assertEqual(coverage_record["record_sha256"], fixture_digest)
+                self.assertEqual(coverage_record["schema_variables"], fields)
+                catalog = read_catalog(release)
+                self.assertEqual(len(catalog["definitions"]), definitions)
+                self.assertEqual(
+                    sum(len(item["fields"]) for item in catalog["definitions"].values()),
+                    fields,
+                )
+
     @unittest.skipUnless(
         shutil.which("julia"), "Julia is required for native qualification"
     )
