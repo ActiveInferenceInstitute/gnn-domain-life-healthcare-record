@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "commit": "91f96a34328a034dff5a77fb178c83c534be5154",
+    "measured_at": "2027-01-01"
+  },
+  "default_branch": "main",
+  "repo": "ActiveInferenceInstitute/gnn-domain-life-healthcare-record",
+  "schema": "aii-readiness/v1",
+  "standard_version": "1.1.0",
+  "tier": "python-library",
+  "waivers": []
+}

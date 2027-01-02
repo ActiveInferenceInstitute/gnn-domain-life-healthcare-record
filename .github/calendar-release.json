@@ -1,0 +1,12 @@
+{
+  "anchors": [
+    "pyproject.toml",
+    "CITATION.cff",
+    "README.md"
+  ],
+  "mode": "snapshot",
+  "rationale": "Snapshot manifest matching the published v2026.12.23 release and GNN Life Post29 Zenodo DOI 10.5281/zenodo.25578807 while preserving the PEP 440 distribution version 2026.12.17.post11 and all SHA-256 verification outputs untouched.",
+  "repository": "ActiveInferenceInstitute/gnn-domain-life-healthcare-record",
+  "schema": 1,
+  "tag": "v2026.12.23"
+}
